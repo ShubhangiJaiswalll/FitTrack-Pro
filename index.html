@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitTrack Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div>
+            <h1>🏋️ FitTrack Pro</h1>
+            <p>Track your fitness journey</p>
+        </div>
+
+        <button id="themeBtn">🌙</button>
+    </div>
+
+    <div class="goal-card">
+        <h2>Daily Goal</h2>
+        <h1 id="totalCalories">0 / 1000</h1>
+
+        <div class="progress">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>🔥 Calories</h3>
+            <p id="calorieStat">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>🏃 Workouts</h3>
+            <p id="workoutCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>⏱ Minutes</h3>
+            <p id="minutesStat">0</p>
+        </div>
+
+    </div>
+
+    <div class="form-card">
+
+        <h2>Add Workout</h2>
+
+        <input
+        type="text"
+        id="workout"
+        placeholder="Workout Name">
+
+        <input
+        type="number"
+        id="duration"
+        placeholder="Duration (mins)">
+
+        <input
+        type="number"
+        id="calories"
+        placeholder="Calories Burned">
+
+        <button onclick="addWorkout()">
+            Add Workout
+        </button>
+
+    </div>
+
+    <div class="history-card">
+
+        <h2>Recent Activity</h2>
+
+        <ul id="workoutList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
